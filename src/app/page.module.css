@@ -1,0 +1,140 @@
+:root {
+  --background: #f8f9fb;
+  --foreground: #f8f9fb;
+  --bs-body-font-family:"Gellix",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+}
+
+.container {
+  font-family: "Inter", sans-serif;
+  padding: 20px;
+  background: #f8f9fb;
+  color: #222;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: var(--bs-body-font-family);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000;
+}
+
+.middle {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.chartBox {
+  flex: 1;
+  min-width: 280px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.chartBox h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.donut {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.donut::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: #fff;
+  border-radius: 50%;
+  top: 30px;
+  left: 30px;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.prompt {
+  color: #4e79ff;
+  font-weight: bold;
+}
+
+.completion {
+  color: #9c6bff;
+  font-weight: bold;
+}
+
+.metaColumn {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.metaBox {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.metaBox h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.metaBox p {
+  font-size: 15px;
+  margin: 4px 0;
+}
